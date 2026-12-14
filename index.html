@@ -236,7 +236,7 @@ function answer(i,btn){
 $("dlgClose").onclick=()=>$("dlg").close();
 $("reset").onclick=()=>{if(confirm("تصفير كل تقدمك ونقاطك؟")){state={};save();render()}};
 $("certBtn").onclick=()=>{
- const name=(($("certName").value||"").trim()||"بطل الأمن السيبراني").replace(/</g,"&lt;");
+ const name=(($("certName").value||"").trim()||"مشارك").replace(/</g,"&lt;");
  const pts=Math.max(0,CH.reduce((sum,c)=>sum+(state[c.id]===1?c.pts:(state[c.id]||0)),0));
  const date=new Date().toLocaleDateString("ar-EG",{year:"numeric",month:"long",day:"numeric"});
  const box=$("certPreview");
@@ -244,7 +244,7 @@ $("certBtn").onclick=()=>{
  <h3 style="font-size:36px;margin:8px 0;color:var(--good)">شهادة إتمام</h3>
  <p style="color:var(--muted)">تشهد منصة أبطال الأمن السيبراني بأن</p>
  <div style="font-size:34px;font-weight:900;color:var(--orange)">${name}</div>
- <p style="color:#cfe3d1">قد أكمل بنجاح التحديات الستة والثلاثين في التصيد وكلمات المرور والهندسة الاجتماعية والبرمجيات الخبيثة والخصوصية وأمان الشبكات، بمجموع ${pts} نقطة، واستحق لقب «بطل الأمن السيبراني».</p>
+ <p style="color:#cfe3d1">قد أكمل التحديات الستة والثلاثين في التصيد وكلمات المرور والهندسة الاجتماعية والبرمجيات الخبيثة والخصوصية وأمان الشبكات، بمجموع ${pts} نقطة، واستحق لقب «${rank(pts)}».</p>
  <div style="color:var(--muted);font-weight:700">Digital Nuqta | نقطة للحلول الرقمية · ${date}</div>`;
  box.style.display="block";
  box.scrollIntoView({behavior:"smooth",block:"center"});
