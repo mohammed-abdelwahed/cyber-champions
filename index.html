@@ -181,11 +181,11 @@ const CH=[
 ];
 const $=id=>document.getElementById(id);
 let state=JSON.parse(localStorage.getItem("cyber-champions")||"{}");
-let filter="الكل",current=null;
+let filter="الكل",current=null,attempts=0;
 function save(){localStorage.setItem("cyber-champions",JSON.stringify(state))}
 function rank(p){return p>=600?"بطل الأمن السيبراني":p>=400?"حارس محترف":p>=240?"صياد تصيد":p>=100?"يقظ متقدم":"مبتدئ يقظ"}
 function render(){
- const pts=CH.filter(c=>state[c.id]).reduce((s,c)=>s+c.pts,0);
+ const pts=Math.max(0,CH.reduce((s,c)=>s+(state[c.id]===1?c.pts:(state[c.id]||0)),0));
  $("points").textContent=pts;$("solved").textContent=Object.keys(state).length;$("total").textContent=CH.length;
  const doneAll=Object.keys(state).length>=CH.length;
  $("certBtn").disabled=!doneAll;$("certBtn").style.opacity=doneAll?1:.45;
@@ -201,7 +201,7 @@ function render(){
  document.querySelectorAll(".card button").forEach(b=>b.onclick=()=>open(+b.dataset.id));
 }
 function open(id){
- current=CH.find(c=>c.id===id);
+ current=CH.find(c=>c.id===id);attempts=0;
  $("dlgMeta").innerHTML=`<span class="tag cat">${current.cat}</span> <span class="tag">${current.lvl}</span> <span class="tag">${current.pts} نقطة</span>`;
  $("dlgTitle").textContent=current.title;$("dlgScenario").textContent=current.sc;$("dlgQ").textContent=current.q;
  $("dlgExplain").className="explain";$("dlgNext").style.display="none";
@@ -211,11 +211,22 @@ function open(id){
 }
 function answer(i,btn){
  const ok=i===current.a;
+ const ex=$("dlgExplain");
+ if(!ok&&attempts===0&&!state[current.id]){
+   attempts=1;btn.disabled=true;btn.classList.add("wrong");
+   ex.className="explain show no";
+   ex.textContent="إجابة غلط. عندك محاولة أخيرة واحدة: لو غلطت تاني هينقص من درجاتك "+current.pts+" نقطة.";
+   return;
+ }
  document.querySelectorAll(".opt").forEach((b,j)=>{b.disabled=true;if(j===current.a)b.classList.add("right")});
  if(!ok)btn.classList.add("wrong");
- const ex=$("dlgExplain");ex.className="explain show "+(ok?"ok":"no");
- ex.textContent=(ok?"أحسنت! ":"ليس تمامًا. ")+current.ex;
- if(ok&&!state[current.id]){state[current.id]=1;save();render()}
+ ex.className="explain show "+(ok?"ok":"no");
+ if(!state[current.id]){
+   if(ok){state[current.id]=attempts?Math.ceil(current.pts/2):current.pts}
+   else{state[current.id]=-current.pts}
+   save();render();
+ }
+ ex.textContent=(ok?(attempts?"صح في المحاولة التانية، وكسبت نصف النقاط. ":"أحسنت! "):"غلط للمرة التانية، ونقص من درجاتك "+current.pts+" نقطة. ")+current.ex;
  const next=CH.find(c=>!state[c.id]&&c.id!==current.id);
  $("dlgNext").style.display=next?"":"none";
  $("dlgNext").onclick=()=>{$("dlg").close();open(next.id)};
