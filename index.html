@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cyber Champions | أبطال الأمن السيبراني — منصة تدريب عربية تفاعلية</title>
+<meta name="description" content="منصة عربية تفاعلية لتعلم الأمن السيبراني بالتحديات: التصيد، كلمات المرور، الهندسة الاجتماعية، البرمجيات الخبيثة، الخصوصية وأمان الشبكات. تحديات واقعية ونقاط وتقدم محفوظ في متصفحك.">
+<link rel="canonical" href="https://mohammed-abdelwahed.github.io/cyber-champions/">
+<meta property="og:type" content="website"><meta property="og:title" content="Cyber Champions | أبطال الأمن السيبراني">
+<meta property="og:description" content="تعلّم الأمن السيبراني بالتحديات الواقعية: اكتشف التصيد، احمِ حساباتك، وفكّر كالمهاجم لتدافع كالمحترف.">
+<meta property="og:url" content="https://mohammed-abdelwahed.github.io/cyber-champions/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/logo.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Cyber Champions | أبطال الأمن السيبراني","applicationCategory":"EducationalApplication","operatingSystem":"Web","inLanguage":"ar","description":"منصة عربية تفاعلية لتعلم الأمن السيبراني بالتحديات الواقعية.","url":"https://mohammed-abdelwahed.github.io/cyber-champions/","publisher":{"@type":"Organization","name":"Digital Nuqta"}}</script>
+<style>
+:root{--green:#4EAD4C;--orange:#E96725;--bg:#0c1a10;--panel:#12261a;--panel2:#17301f;--line:#26503a;--ink:#eef7ee;--muted:#a9c4ae;--bad:#ff7a6b;--good:#7ee08a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Cairo',system-ui,Tahoma,Arial,sans-serif;background:radial-gradient(1000px 500px at 85% -10%,#1d4a2a55,transparent),var(--bg);color:var(--ink);line-height:1.8}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;background:#0c1a10ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 0}
+.nav img{height:42px}.nav nav{display:flex;gap:18px;font-size:15px;font-weight:700}.nav a{text-decoration:none;color:var(--ink)}
+.hero{padding:64px 0 30px;text-align:center}
+.eyebrow{color:var(--orange);font-weight:900;font-size:18px}
+h1{font-size:clamp(36px,6vw,64px);line-height:1.25;margin:8px 0;font-weight:900}
+h1 .g{color:var(--green)}h1 .o{color:var(--orange)}
+.lead{color:var(--muted);font-size:clamp(17px,2.4vw,21px);max-width:820px;margin:0 auto}
+.stats{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin:34px 0 8px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:16px 30px;min-width:160px}
+.stat b{display:block;font-size:34px;font-weight:900;color:var(--green)}
+.stat span{color:var(--muted);font-weight:700}
+.progress{max-width:640px;margin:22px auto 0;background:var(--panel);border:1px solid var(--line);border-radius:999px;height:20px;overflow:hidden}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--green),var(--orange));transition:width .5s}
+.rank{text-align:center;color:var(--muted);font-weight:800;margin-top:10px}
+.rank b{color:var(--orange)}
+section{padding:44px 0}
+h2{font-size:clamp(26px,4vw,38px);font-weight:900;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.chip{background:var(--panel);border:1.5px solid var(--line);color:var(--ink);border-radius:999px;padding:7px 20px;font-family:inherit;font-weight:800;font-size:15px;cursor:pointer}
+.chip.on{background:var(--green);border-color:var(--green);color:#08130b}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.card{background:var(--panel);border:1.5px solid var(--line);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:8px}
+.card.done{border-color:var(--green)}
+.card .meta{display:flex;gap:8px;flex-wrap:wrap}
+.tag{font-size:13px;font-weight:900;border-radius:999px;padding:2px 12px;background:#ffffff14;color:var(--muted)}
+.tag.cat{color:var(--orange);background:#e9672522}
+.card h3{margin:2px 0;font-size:21px;font-weight:900}
+.card p{color:var(--muted);margin:0;flex:1}
+.card button{background:var(--green);color:#08130b;border:0;border-radius:14px;padding:11px;font-family:inherit;font-weight:900;font-size:16px;cursor:pointer}
+.card.done button{background:var(--panel2);color:var(--good);border:1.5px solid var(--green)}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.tip{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:20px}
+.tip b{color:var(--green);font-size:18px}.tip p{color:var(--muted);margin:4px 0 0}
+dialog{background:var(--panel);color:var(--ink);border:1.5px solid var(--line);border-radius:26px;max-width:680px;width:calc(100% - 32px);padding:30px}
+dialog::backdrop{background:#000a}
+dialog h3{margin:0 0 4px;font-size:24px;font-weight:900}
+.scenario{background:#0a140d;border:1px solid var(--line);border-radius:16px;padding:16px 18px;white-space:pre-line;color:#d8ecd9}
+.opts{display:grid;gap:10px;margin-top:16px}
+.opt{text-align:right;background:var(--panel2);border:1.5px solid var(--line);color:var(--ink);border-radius:14px;padding:12px 16px;font-family:inherit;font-size:16px;font-weight:700;cursor:pointer}
+.opt.right{border-color:var(--good);background:#1d4a2a}
+.opt.wrong{border-color:var(--bad);background:#4a201d}
+.explain{display:none;margin-top:16px;border-radius:16px;padding:14px 18px;font-weight:700}
+.explain.show{display:block}.explain.ok{background:#1d4a2a}.explain.no{background:#4a201d}
+.dlg-actions{display:flex;gap:10px;margin-top:18px}
+.dlg-actions button{flex:1;border-radius:14px;padding:11px;font-family:inherit;font-weight:900;font-size:16px;cursor:pointer;border:1.5px solid var(--line);background:transparent;color:var(--ink)}
+.dlg-actions .primary{background:var(--orange);border-color:var(--orange);color:#fff}
+footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--muted);text-align:center}
+footer img{height:44px}
+.reset{background:none;border:0;color:var(--muted);font-family:inherit;font-weight:700;cursor:pointer;text-decoration:underline}
+@media(max-width:640px){.nav nav a:not(:last-child){display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a href="#" aria-label="Cyber Champions"><img src="assets/logo.svg" alt="Digital Nuqta"></a>
+<nav><a href="#challenges">التحديات</a><a href="#rules">قواعد الحماية</a><a href="https://github.com/mohammed-abdelwahed/cyber-champions">GitHub</a></nav></div></header>
+<main class="wrap">
+<div class="hero">
+<div class="eyebrow">Cyber Champions · منصة تدريب عربية</div>
+<h1>أبطال <span class="g">الأمن</span> <span class="o">السيبراني</span></h1>
+<p class="lead">تعلّم الأمن السيبراني بالتحديات الواقعية لا بالمحاضرات: رسائل تصيد حقيقية الشكل، كلمات مرور تُخمَّن، مكالمات هندسة اجتماعية، وملفات خبيثة. فكّر كالمهاجم، وتصرّف كالمحترف، واجمع النقاط حتى لقب البطل.</p>
+<div class="stats">
+<div class="stat"><b id="points">0</b><span>نقطة</span></div>
+<div class="stat"><b id="solved">0</b><span>تحدٍّ محلول</span></div>
+<div class="stat"><b id="total">0</b><span>تحديًا متاحًا</span></div>
+</div>
+<div class="progress" aria-label="تقدمك"><i id="bar"></i></div>
+<p class="rank">رتبتك الحالية: <b id="rank">مبتدئ يقظ</b> · <button class="reset" id="reset">تصفير التقدم</button></p>
+</div>
+
+<section id="challenges">
+<h2>التحديات</h2>
+<p class="sub">اختر مسارًا أو العب الكل. كل تحدٍّ موقف واقعي بسؤال واحد وشرح فوري، وتقدمك محفوظ في متصفحك بلا حساب ولا تتبع.</p>
+<div class="filters" id="filters"></div>
+<div class="grid" id="grid"></div>
+</section>
+
+<section id="rules">
+<h2>قواعد الحماية الذهبية</h2>
+<p class="sub">ست قواعد تختصر معظم ما تحميك به التحديات.</p>
+<div class="tips">
+<div class="tip"><b>توقّف قبل الضغط</b><p>الاستعجال والتهديد والجوائز المفاجئة علامات تصيد. خذ نفسًا وتحقق من المصدر بقناة مستقلة.</p></div>
+<div class="tip"><b>كلمة مرور لكل حساب</b><p>عبارة طويلة فريدة لكل حساب، ومدير كلمات مرور يحفظها عنك. إعادة الاستخدام تعني سقوط الكل بسقوط واحد.</p></div>
+<div class="tip"><b>التحقق بخطوتين دائمًا</b><p>فعّله في البريد والبنوك والتواصل. تطبيق مصادقة أو مفتاح أمان أفضل من رسائل SMS.</p></div>
+<div class="tip"><b>حدّث كل شيء</b><p>معظم الاختراقات تستغل ثغرات معروفة لها تحديث جاهز. التحديث التلقائي صديقك.</p></div>
+<div class="tip"><b>النسخ الاحتياطي 3-2-1</b><p>ثلاث نسخ، على وسيطين مختلفين، وواحدة خارج المكان. هو دفاعك الأخير ضد برامج الفدية.</p></div>
+<div class="tip"><b>أقل صلاحية ممكنة</b><p>لا تمنح تطبيقًا أو شخصًا أكثر مما يحتاجه عمله. الصلاحية الزائدة باب مفتوح بلا حارس.</p></div>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><img src="assets/logo.svg" alt="Digital Nuqta">
+<p><b>Cyber Champions | أبطال الأمن السيبراني</b> — مشروع تعليمي عربي مفتوح من Digital Nuqta، يعمل بالكامل في متصفحك بلا حساب ولا تتبع.</p>
+<p>المحتوى توعوي دفاعي: يعلّم اكتشاف الهجمات والوقاية منها، ولا يقدّم أدوات أو تعليمات هجومية.</p></div></footer>
+
+<dialog id="dlg">
+<div class="meta" id="dlgMeta"></div>
+<h3 id="dlgTitle"></h3>
+<div class="scenario" id="dlgScenario"></div>
+<p id="dlgQ" style="font-weight:900"></p>
+<div class="opts" id="dlgOpts"></div>
+<div class="explain" id="dlgExplain"></div>
+<div class="dlg-actions">
+<button id="dlgClose">إغلاق</button>
+<button class="primary" id="dlgNext" style="display:none">التحدي التالي ←</button>
+</div>
+</dialog>
+
+<script>
+const CATS=["الكل","التصيد","كلمات المرور","الهندسة الاجتماعية","البرمجيات الخبيثة","الخصوصية","الشبكات"];
+const CH=[
+{id:1,cat:"التصيد",lvl:"مبتدئ",pts:10,title:"رسالة البنك المستعجلة",sc:"تصلك رسالة: «عميلنا العزيز، تم تجميد حسابك بسبب نشاط مريب. فعّل حسابك الآن خلال ساعتين وإلا سيُغلق نهائيًا: bank-secure-verify.example/login»",q:"ما التصرف الصحيح؟",opts:["الضغط على الرابط وتسجيل الدخول بسرعة قبل الإغلاق","تجاهل الرابط، وفتح تطبيق البنك الرسمي أو الاتصال برقم ظهر البطاقة","الرد على الرسالة بسؤالهم عن التفاصيل","إعادة إرسال الرسالة لأصدقائك لتحذيرهم مع الرابط"],a:1,ex:"الاستعجال والتهديد بالإغلاق ونطاق غريب ليست لغة بنكك. التحقق يكون دائمًا بقناة مستقلة تعرفها أنت، لا برابط جاءك في رسالة."},
+{id:2,cat:"التصيد",lvl:"متوسط",pts:20,title:"فاتورة المورّد المعدّلة",sc:"محاسب شركتك يستلم بريدًا من مورّد معروف: «غيّرنا حسابنا البنكي، حوّلوا فاتورة هذا الشهر إلى الحساب الجديد المرفق». عنوان المرسل يبدو صحيحًا تقريبًا، لكن حرفًا واحدًا مختلف في النطاق.",q:"ما الخطوة الأهم قبل التحويل؟",opts:["التحويل فورًا حتى لا تتأخر العلاقة مع المورّد","الاتصال بالمورّد برقم معروف سابقًا لتأكيد تغيير الحساب صوتيًا","سؤال المرسل في نفس البريد إن كان التغيير حقيقيًا","تحويل مبلغ صغير أولًا للتجربة"],a:1,ex:"احتيال تغيير الحساب البنكي من أخطر هجمات الشركات. أي تغيير في بيانات الدفع يُؤكَّد بقناة مستقلة معروفة مسبقًا، لا بالرد على نفس الرسالة."},
+{id:3,cat:"كلمات المرور",lvl:"مبتدئ",pts:10,title:"اختر كلمة المرور الأقوى",sc:"أربعة خيارات لحساب بريدك الرئيسي. المهاجم يستخدم قواميس كلمات وتسريبات سابقة وتخمينًا آليًا سريعًا.",q:"أيها الأصعب على التخمين؟",opts:["P@ssw0rd2026!","Mohamed1990","قهوة-الصباح-تفتح-الباب-٧","Qwerty123456"],a:2,ex:"الطول يكسب التعقيد الشكلي. عبارة طويلة من كلمات غير مترابطة أصعب بمراحل من كلمة قصيرة برموز، وأسهل عليك في الحفظ. ومدير كلمات المرور يجعل كل حساب بعبارة فريدة."},
+{id:4,cat:"كلمات المرور",lvl:"متوسط",pts:20,title:"تسريب واحد يسقط الكل",sc:"تسرّب موقع تسوق تستخدمه، وكلمة مرورك فيه هي نفسها لبريدك وحسابك البنكي تقريبًا مع تغيير رقم أخير.",q:"ما الخطر الحقيقي هنا؟",opts:["لا خطر، فالموقع المسرب صغير","المهاجمون يجرّبون البيانات المسربة آليًا على البريد والبنوك، والتشابه لا يحميك","الخطر فقط إن كان اسمك في التسريب","يكفي تغيير كلمة مرور موقع التسوق"],a:1,ex:"حشو بيانات الاعتماد آلي وسريع. كلمة فريدة لكل حساب مع تحقق بخطوتين يجعل تسريب موقع واحد حدثًا مزعجًا لا كارثة."},
+{id:5,cat:"الهندسة الاجتماعية",lvl:"مبتدئ",pts:10,title:"مكالمة الدعم الفني",sc:"يتصل بك شخص: «أنا من الدعم الفني لشركة الاتصالات، لاحظنا اختراقًا لخطك. أعطني رمز التحقق الذي وصلك الآن لنوقفه». وصلك فعلًا رمز قبل دقيقة.",q:"ماذا تفعل؟",opts:["تعطيه الرمز بسرعة لإيقاف الاختراق","ترفض: رمز التحقق لا يُقال لأحد أبدًا، وتغلق وتتصل بالشركة برقمها الرسمي","تعطيه نصف الرمز فقط","تسأله عن اسمه ثم تعطيه الرمز"],a:1,ex:"رمز التحقق هو مفتاح حسابك، وأي جهة حقيقية لن تطلبه منك. المهاجم أطلق عملية دخول لحسابك ويحتاج الرمز الذي وصلك ليكملها."},
+{id:6,cat:"الهندسة الاجتماعية",lvl:"متقدم",pts:30,title:"المدير يطلب بطاقات هدايا",sc:"تصلك رسالة واتساب من رقم جديد بصورة مديرك: «أنا في اجتماع، اشترِ ٥ بطاقات هدايا بسرعة وصوّر الأكواد، وسأعوّضك اليوم. لا تخبر أحدًا، مفاجأة للفريق».",q:"ما العلامات وما التصرف؟",opts:["طلب عاجل وسري وبقناة جديدة: أتحقق من المدير بقناته المعروفة قبل أي شراء","المدير مشغول، أنفّذ ثم أخبره","أشتري بطاقة واحدة كتجربة","أطلب منه إرسال صوته، فإذا أرسل مقطعًا صوتيًا أنفّذ"],a:0,ex:"السرية والاستعجال وقناة جديدة ثلاثية احتيال كلاسيكية، والصوت نفسه يمكن استنساخه اليوم. التحقق بقناة معروفة مسبقًا يحسم الأمر في دقيقة."},
+{id:7,cat:"البرمجيات الخبيثة",lvl:"مبتدئ",pts:10,title:"مرفق الفاتورة الغامض",sc:"بريد من عنوان لا تعرفه: «فاتورتك جاهزة» ومرفق اسمه Invoice.pdf.exe. لم تطلب شيئًا من هذه الجهة.",q:"ما التصرف الصحيح؟",opts:["فتح المرفق لمعرفة ما هو","حذف الرسالة: امتداد exe متنكر في صورة PDF علامة خطر واضحة","حفظ المرفق وفتحه لاحقًا على هاتفك","إعادة توجيهه لقسم تقنية المعلومات دون تعليق"],a:1,ex:"الملفات التنفيذية المتنكرة بأسماء مستندات من أقدم حيل البرمجيات الخبيثة وأنجحها. لا تفتح مرفقًا لم تتوقعه، وفعّل إظهار امتدادات الملفات دائمًا."},
+{id:8,cat:"البرمجيات الخبيثة",lvl:"متوسط",pts:20,title:"برنامج الفدية ضرب الشركة",sc:"صباح الاثنين: ملفات خادم الشركة مشفرة ورسالة تطلب فدية بعملة رقمية خلال ٧٢ ساعة. لديكم نسخة احتياطية على قرص موصول بالخادم نفسه دائمًا.",q:"ما المشكلة الأكبر في وضعكم؟",opts:["مبلغ الفدية مرتفع","النسخة الاحتياطية الموصولة دائمًا غالبًا شُفّرت مع الخادم، فلا نسخة نظيفة للاستعادة","المهاجم اختار يوم الاثنين","لا توجد مشكلة، ندفع ونستعيد"],a:1,ex:"النسخ الاحتياطي الحقيقي منفصل أو غير قابل للتعديل، مع اختبار استعادة دوري. الدفع لا يضمن الاستعادة ويموّل الهجوم التالي."},
+{id:9,cat:"الخصوصية",lvl:"مبتدئ",pts:10,title:"اختبار الشخصية الممتع",sc:"تطبيق على التواصل: «اكتشف اسمك الملكي! ادمج اسم أول حيوان أليف وشارع طفولتك وسنة ميلادك» ويطلب تسجيل الدخول بحسابك.",q:"ما الخطر الخفي؟",opts:["لا خطر، مجرد لعبة","هذه بالضبط إجابات أسئلة استعادة الحسابات، وأنت تسلّمها طوعًا","الخطر أن النتيجة قد تكون محرجة","يكفي استخدام اسم مستعار"],a:1,ex:"أسئلة الأمان التقليدية إجاباتها تُجمع من منشوراتك وألعاب كهذه. لا تنشر ما يمكن أن يكون مفتاح استعادة لحسابك."},
+{id:10,cat:"الخصوصية",lvl:"متوسط",pts:20,title:"صلاحيات التطبيق المجاني",sc:"تطبيق مصباح يدوي مجاني يطلب الوصول إلى جهات الاتصال والموقع والميكروفون والرسائل قبل أن يعمل.",q:"ما القرار الصحيح؟",opts:["الموافقة، فكل التطبيقات تطلب ذلك","رفض التطبيق: صلاحيات لا علاقة لها بوظيفته تعني أنك أنت المنتج","الموافقة ثم حذف التطبيق بعد الاستخدام","منح الموقع فقط"],a:1,ex:"مبدأ أقل صلاحية: وظيفة بسيطة لا تحتاج بياناتك كلها. الصلاحيات الزائدة تُباع أو تُسرَّب، وثمن المجاني هنا هو خصوصيتك."},
+{id:11,cat:"الشبكات",lvl:"مبتدئ",pts:10,title:"واي فاي المقهى المجاني",sc:"في مقهى، شبكتان: Cafe_Free وCafe_Guest_5G. تحتاج الدخول إلى حسابك البنكي الآن.",q:"ما الأأمن؟",opts:["الاتصال بأي شبكة، فالبنك يستخدم HTTPS","استخدام بيانات هاتفك للبنك، وتأجيل ما يمكن على الشبكات العامة","اختيار الشبكة الأقوى إشارة","الاتصال ثم تفعيل وضع الطيران بعد الدخول"],a:1,ex:"HTTPS يحمي المحتوى غالبًا، لكن الشبكات المزيفة وصفحات الدخول المقلدة تخدع كثيرين. العمليات الحساسة على بيانات هاتفك أو شبكة تثق بها."},
+{id:12,cat:"الشبكات",lvl:"متقدم",pts:30,title:"راوتر البيت كما جاء",sc:"راوتر منزلك منذ سنوات: كلمة مرور الإدارة الافتراضية، تحديثات لم تُثبّت قط، وشبكة ضيوف مفتوحة بلا كلمة مرور، وكل أجهزة البيت الذكية على الشبكة نفسها مع لابتوب عملك.",q:"ما أول إصلاحين بأعلى أثر؟",opts:["شراء راوتر أغلى وتغيير اسم الشبكة","تغيير كلمات المرور الافتراضية وتحديث النظام، ثم عزل الأجهزة الذكية والضيوف عن شبكة العمل","إخفاء اسم الشبكة فقط","إطفاء الراوتر ليلًا"],a:1,ex:"الإعدادات الافتراضية معروفة للمهاجمين منشورة في قوائم. كلمات مرور قوية وتحديثات وعزل الشبكات يغلق معظم أبواب البيت الرقمي."},
+{id:13,cat:"التصيد",lvl:"متقدم",pts:30,title:"رابط يبدو صحيحًا تمامًا",sc:"رسالة من «منصة العمل»: الرابط الظاهر في النص هو company.example، لكن عند تمرير المؤشر فوقه يظهر نطاق آخر بحروف متشابهة بصريًا. الصفحة التي تفتح نسخة طبق الأصل من صفحة الدخول.",q:"ما الدرس؟",opts:["شكل الصفحة الصحيح يعني أنها حقيقية","النص الظاهر لا يعني شيئًا؛ النطاق الفعلي هو الحكم، والأفضل الدخول من علامة مرجعية محفوظة","الحروف المتشابهة لا تخدع المتصفح","شهادة HTTPS تعني أن الموقع موثوق"],a:1,ex:"المهاجم ينسخ الشكل في دقائق ويحصل على شهادة HTTPS لنطاقه المزيف أيضًا. علامتك المرجعية ومدير كلمات المرور الذي يرفض الملء على نطاق غريب هما خط دفاعك."},
+{id:14,cat:"كلمات المرور",lvl:"متقدم",pts:30,title:"التحقق بخطوتين تحت الهجوم",sc:"حسابك محمي برسائل SMS. تصلك رسائل رموز متتالية لم تطلبها، ثم مكالمة من «البنك» يطلب آخر رمز وصل إليك لتأكيد إيقاف محاولة اختراق.",q:"ما الذي يحدث فعلًا؟",opts:["البنك يحميك ويحتاج الرمز","مهاجم يملك كلمة مرورك ويغرقك بالرموز ليدفعك لتسليم واحد، أو ينتزعه بالمكالمة","خلل تقني في شبكة الاتصالات","شخص أخطأ في رقم هاتفه"],a:1,ex:"إغراق الرموز ثم مكالمة الإنقاذ مسرحية واحدة. لا تسلّم رمزًا أبدًا، غيّر كلمة المرور فورًا من التطبيق الرسمي، وانتقل لتطبيق مصادقة أو مفتاح أمان."},
+{id:15,cat:"الهندسة الاجتماعية",lvl:"متوسط",pts:20,title:"زميل جديد يسأل كثيرًا",sc:"شخص يدّعي أنه موظف جديد في فرع آخر يسألك على التواصل عن أسماء مديري الأقسام وأنظمة الشركة الداخلية ومواعيد إجازات المدير المالي، بحجة تجهيز عرض تقديمي.",q:"ما التصرف المهني الصحيح؟",opts:["مساعدته، فهو زميل","عدم مشاركة معلومات داخلية، وتوجيهه لقنوات الشركة الرسمية وإبلاغ الأمن إن تكرر السؤال","مشاركة المعلومات العامة فقط من ذاكرتك","سؤاله عن صورته الشخصية للتحقق"],a:1,ex:"جمع المعلومات الداخلية هو مرحلة الاستطلاع قبل هجمات أكبر. التحقق من الهوية يكون عبر قنوات الشركة، لا عبر ملف تواصل اجتماعي."},
+{id:16,cat:"البرمجيات الخبيثة",lvl:"متقدم",pts:30,title:"تحديث المتصفح المفاجئ",sc:"أثناء تصفح موقع أخبار، نافذة كبيرة: «متصفحك قديم ومعرّض للخطر، حدّث الآن» وزر تحميل يبدأ تنزيل ملف تنفيذي فورًا.",q:"ما الحقيقة؟",opts:["الموقع اكتشف ثغرة في متصفحك فعلًا","تحديثات المتصفح تأتي من المتصفح نفسه أو متجر التطبيقات، لا من نوافذ المواقع","التحميل آمن ما دام الموقع إخباريًا معروفًا","ثبّت التحديث ثم افحص الجهاز"],a:1,ex:"نوافذ التحديث المزيفة بوابة كلاسيكية للبرمجيات الخبيثة. حدّث فقط من داخل البرنامج نفسه أو متجره الرسمي، وأغلق النافذة دون ضغط أي زر فيها."},
+{id:17,cat:"الخصوصية",lvl:"متقدم",pts:30,title:"صورة بطاقة الصعود",sc:"نشرت صورة تذكرة سفرك بحماس: الاسم ورقم الحجز والباركود واضحان. بعد ساعات، تغيّر مقعدك ووجبتك في الحجز دون علمك.",q:"كيف حدث ذلك؟",opts:["صدفة من شركة الطيران","رقم الحجز والباركود في الصورة يكفيان لإدارة الحجز وتعديله من أي شخص","أحد أصدقائك يمزح معك حتمًا","الشركة تنشر بيانات الركاب"],a:1,ex:"الباركودات وأرقام الحجز مفاتيح لا صور تذكارية. انشر فرحتك بالسفر، واحتفظ بالمفاتيح لنفسك."},
+{id:18,cat:"الشبكات",lvl:"متوسط",pts:20,title:"VPN لكل شيء؟",sc:"إعلان يقول: «VPN يحميك من كل الاختراقات ويجعلك مجهولًا تمامًا على الإنترنت». صديقك يفكر في الاعتماد عليه وحده والاستغناء عن الحذر.",q:"ما التقييم الدقيق؟",opts:["صحيح، VPN درع كامل","VPN يشفر اتصالك ويخفي عنوانك عن الشبكة المحلية، لكنه لا يوقف التصيد ولا البرمجيات الخبيثة ولا يلغي تتبع حساباتك","VPN يبطئ الإنترنت فقط بلا فائدة","يكفي VPN مجاني أيًا كان مصدره"],a:1,ex:"VPN أداة خصوصية مفيدة في مكانها، لا بديل عن كلمات مرور قوية وتحقق بخطوتين ويقظة ضد التصيد. واختر مزودًا موثوقًا، فأنت تنقل ثقتك إليه."}
+];
+const $=id=>document.getElementById(id);
+let state=JSON.parse(localStorage.getItem("cyber-champions")||"{}");
+let filter="الكل",current=null;
+function save(){localStorage.setItem("cyber-champions",JSON.stringify(state))}
+function rank(p){return p>=300?"بطل الأمن السيبراني":p>=200?"حارس محترف":p>=120?"صياد تصيد":p>=50?"يقظ متقدم":"مبتدئ يقظ"}
+function render(){
+ const pts=CH.filter(c=>state[c.id]).reduce((s,c)=>s+c.pts,0);
+ $("points").textContent=pts;$("solved").textContent=Object.keys(state).length;$("total").textContent=CH.length;
+ $("bar").style.width=(Object.keys(state).length/CH.length*100)+"%";$("rank").textContent=rank(pts);
+ $("filters").innerHTML=CATS.map(c=>`<button class="chip ${c===filter?"on":""}" data-cat="${c}">${c}</button>`).join("");
+ document.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{filter=b.dataset.cat;render()});
+ $("grid").innerHTML=CH.filter(c=>filter==="الكل"||c.cat===filter).map(c=>`
+ <article class="card ${state[c.id]?"done":""}">
+ <div class="meta"><span class="tag cat">${c.cat}</span><span class="tag">${c.lvl}</span><span class="tag">${c.pts} نقطة</span>${state[c.id]?'<span class="tag">تم حلّه ✓</span>':""}</div>
+ <h3>${c.title}</h3><p>${c.sc.slice(0,110)}…</p>
+ <button data-id="${c.id}">${state[c.id]?"العب مرة أخرى":"ابدأ التحدي"}</button></article>`).join("");
+ document.querySelectorAll(".card button").forEach(b=>b.onclick=()=>open(+b.dataset.id));
+}
+function open(id){
+ current=CH.find(c=>c.id===id);
+ $("dlgMeta").innerHTML=`<span class="tag cat">${current.cat}</span> <span class="tag">${current.lvl}</span> <span class="tag">${current.pts} نقطة</span>`;
+ $("dlgTitle").textContent=current.title;$("dlgScenario").textContent=current.sc;$("dlgQ").textContent=current.q;
+ $("dlgExplain").className="explain";$("dlgNext").style.display="none";
+ $("dlgOpts").innerHTML=current.opts.map((o,i)=>`<button class="opt" data-i="${i}">${o}</button>`).join("");
+ document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>answer(+b.dataset.i,b));
+ $("dlg").showModal();
+}
+function answer(i,btn){
+ const ok=i===current.a;
+ document.querySelectorAll(".opt").forEach((b,j)=>{b.disabled=true;if(j===current.a)b.classList.add("right")});
+ if(!ok)btn.classList.add("wrong");
+ const ex=$("dlgExplain");ex.className="explain show "+(ok?"ok":"no");
+ ex.textContent=(ok?"أحسنت! ":"ليس تمامًا. ")+current.ex;
+ if(ok&&!state[current.id]){state[current.id]=1;save();render()}
+ const next=CH.find(c=>!state[c.id]&&c.id!==current.id);
+ $("dlgNext").style.display=next?"":"none";
+ $("dlgNext").onclick=()=>{$("dlg").close();open(next.id)};
+}
+$("dlgClose").onclick=()=>$("dlg").close();
+$("reset").onclick=()=>{if(confirm("تصفير كل تقدمك ونقاطك؟")){state={};save();render()}};
+render();
+</script>
+</body></html>
